@@ -75,6 +75,7 @@
 - letters: 30 €
 - tshirts: 40 €
 - misc: paper, paper color
+
 _total: 285 €_
 
 ## Jochen
