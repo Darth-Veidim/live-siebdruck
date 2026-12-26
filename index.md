@@ -83,6 +83,8 @@ _total: 285 €_
 - textile color:
 - paper towls:
 - talc:
+- scharniere for Vadim
+- White textile color for Vadim
 
 ## Earnings
 - artwalk:
