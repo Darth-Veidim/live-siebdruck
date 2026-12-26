@@ -68,9 +68,21 @@
 - [ ] kasse
 
 # expences
+## Vadim
 - participation: 	40	€
 - bags: 			171	€
 - desks:			4 €
-- letters:
-- miscellaneous:
-- colors:
+- letters: 30 €
+- tshirts: 40 €
+- misc: paper, paper color
+_total: 285 €_
+
+## Jochen
+- paper:
+- textile color:
+- paper towls:
+- talc:
+
+## Earnings
+- artwalk:
+- sold bags:
