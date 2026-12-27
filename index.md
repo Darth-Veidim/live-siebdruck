@@ -67,6 +67,13 @@
 - [ ] cabel extender
 - [ ] kasse
 
+### Live Siebdruck
+Wir lieben Siebdruck, weil er direkt, handgemacht und nie ganz vorhersehbar ist. In einer Welt, in der immer mehr Prozesse automatisiert werden, möchten wir das Gegenteil feiern: Farbe, Papier, Stoff, unperfekte Kanten und das gute Gefühl, etwas mit den eigenen Händen zu schaffen.
+An unserem Stand könnt ihr Siebdruck selbst ausprobieren und eure eigene Stofftasche oder Postkarte bedrucken. Sucht euch ein Motiv aus, schnappt euch eine Rakel und probiert es einfach aus. Vorkenntnisse braucht ihr keine.
+### Blaue Gießkannen
+Blaue Gießkannen ist ein Kollektiv für gemeinsames Machen, Ausprobieren und Experimentieren. Wir verstehen Kunst als einen offenen Prozess, bei dem Ideen entstehen, sich verändern und miteinander vermischen können.
+Unser Kollektiv ist ein Spielplatz für Ideen, Materialien und unterschiedliche Arbeitsweisen. Manchmal wachsen die Dinge nach Plan. Manchmal wachsen sie quer. Wir mögen beides.
+
 # expences
 ## Vadim
 - participation: 	40	€
